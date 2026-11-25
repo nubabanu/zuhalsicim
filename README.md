@@ -1,7 +1,12 @@
-I like problems where the algorithm has to be invented first.
+I like problems where the algorithm has to be invented first, and results that can be checked.
 
-- **Now:** I build LLM systems at my company: agents, document pipelines, evaluation.
-- **Before:** co-designed an algorithm that finds the business processes hidden in 50,000 emails. Bachelor thesis on which LLM techniques really work for text-to-SQL: [Text-2-SQL](https://github.com/zuhalsicim/Text-2-SQL).
-- **For fun:** game jams ([ChessMania](https://github.com/zuhalsicim/ChessMania) and its [minimax opponent](https://github.com/zuhalsicim/ChessBot)), Kaggle hackathons ([insect species](https://github.com/zuhalsicim/Insect_Species_Classification)), puzzle and strategy games.
+- **Now:** I build and run LLM systems in production: agents with tools over MCP, retrieval, evaluation in CI, self-hosted models with vLLM.
+- **Measured in public:**
+  - [sql-under-compression](https://github.com/zuhalsicim/sql-under-compression): what quantization really costs a code model. 4-bit looked free on 200 Spider questions and lost 3.2 points on all 1,034.
+  - [masking-roundtrip](https://github.com/zuhalsicim/masking-roundtrip): masking personal data before an LLM sees it. Rules and NER together still let 8 % of the values through, all of them names.
+  - [retrieval-model-choice](https://github.com/zuhalsicim/retrieval-model-choice): which embedding model for German retrieval, with paired statistics, index quantization and a licence check.
+  - [release-gate](https://github.com/zuhalsicim/release-gate): ship, hold or cannot tell, decided from measured results.
+- **Before:** co-designed, remotely with a team in New York, an algorithm that finds the business processes hidden in 50,000 emails. Bachelor thesis on which LLM techniques really work for text-to-SQL: [Text-2-SQL](https://github.com/zuhalsicim/Text-2-SQL).
+- **For fun:** physics and mathematics, competitive programming, game jams ([ChessMania](https://github.com/zuhalsicim/ChessMania) and its [minimax opponent](https://github.com/zuhalsicim/ChessBot)), Kaggle hackathons ([insect species](https://github.com/zuhalsicim/Insect_Species_Classification)).
 
 Marburg, Germany · [LinkedIn](https://www.linkedin.com/in/zuhal-sicim-70908b167)
