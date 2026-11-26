@@ -2,7 +2,7 @@ I like problems where the algorithm has to be invented first, and results that c
 
 - **Now:** I build and run LLM systems in production: agents with tools over MCP, retrieval, evaluation in CI, self-hosted models with vLLM.
 - **Measured in public:**
-  - [sql-under-compression](https://github.com/zuhalsicim/sql-under-compression): what quantization really costs a code model. 4-bit looked free on 200 Spider questions and lost 3.2 points on all 1,034.
+  - [sql-under-compression](https://github.com/zuhalsicim/sql-under-compression): what quantization really costs a code model. on 200 Spider questions 4-bit lost 2 points, inside the noise; on all 1,034 it lost 3.2 points (p < 0.001).
   - [cooling-surrogate](https://github.com/zuhalsicim/cooling-surrogate): a neural shortcut for a physics simulation, with the platform around it. A verified cooling solver, versioned data, a model registry, and a release gate with physics checks that blocked a compressed model whose errors looked fine.
   - [masking-roundtrip](https://github.com/zuhalsicim/masking-roundtrip): masking personal data before an LLM sees it. Rules and NER together still let 8 % of the values through, all of them names.
   - [retrieval-model-choice](https://github.com/zuhalsicim/retrieval-model-choice): which embedding model for German retrieval, with paired statistics, index quantization and a licence check.
