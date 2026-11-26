@@ -8,6 +8,7 @@ I like problems where the algorithm has to be invented first, and results that c
   - [retrieval-model-choice](https://github.com/zuhalsicim/retrieval-model-choice): which embedding model for German retrieval, with paired statistics, index quantization and a licence check.
   - [release-gate](https://github.com/zuhalsicim/release-gate): ship, hold or cannot tell, decided from measured results.
   - [resumable-eval](https://github.com/zuhalsicim/resumable-eval): the 1,034-question benchmark as a Temporal workflow with retries, a fallback model and a cost budget. CI kills the worker halfway; the run still counts every question once.
+  - [gpu-fleet-scheduling](https://github.com/zuhalsicim/gpu-fleet-scheduling): does knowing the GPU type pay when scheduling a mixed fleet? A simulator replaying Alibaba's 2020 GPU cluster trace, checked against queueing theory first: on the trace's own fleet, type-aware placement cuts mean job completion time by 53 %.
 - **Before:** co-designed, remotely with a team in New York, an algorithm that finds the business processes hidden in 50,000 emails. Bachelor thesis on which LLM techniques really work for text-to-SQL: [Text-2-SQL](https://github.com/zuhalsicim/Text-2-SQL).
 - **For fun:** physics and mathematics, competitive programming, game jams ([ChessMania](https://github.com/zuhalsicim/ChessMania) and its [minimax opponent](https://github.com/zuhalsicim/ChessBot)), Kaggle hackathons ([insect species](https://github.com/zuhalsicim/Insect_Species_Classification)).
 
