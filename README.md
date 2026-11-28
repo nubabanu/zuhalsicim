@@ -1,15 +1,19 @@
-I like problems where the algorithm has to be invented first, and results that can be checked.
+Hi, I'm Zuhal, an ML engineer near Marburg, Germany.
 
-- **Now:** I build and run LLM systems in production: agents with tools over MCP, retrieval, evaluation in CI, self-hosted models with vLLM.
-- **Measured in public:**
-  - [sql-under-compression](https://github.com/zuhalsicim/sql-under-compression): what quantization really costs a code model. On 200 Spider questions 4-bit lost 2 points, inside the noise; on all 1,034 it lost 3.2 points (p < 0.001).
-  - [cooling-surrogate](https://github.com/zuhalsicim/cooling-surrogate): a neural shortcut for a physics simulation, with the platform around it. A verified cooling solver, versioned data, a model registry, and a release gate with physics checks that blocked a compressed model whose errors looked fine.
-  - [masking-roundtrip](https://github.com/zuhalsicim/masking-roundtrip): masking personal data before an LLM sees it. Rules and NER together still let 8 % of the values through, all of them names.
-  - [retrieval-model-choice](https://github.com/zuhalsicim/retrieval-model-choice): which embedding model for German retrieval, with paired statistics, index quantization and a licence check.
-  - [release-gate](https://github.com/zuhalsicim/release-gate): ship, hold or cannot tell, decided from measured results.
-  - [resumable-eval](https://github.com/zuhalsicim/resumable-eval): the 1,034-question benchmark as a Temporal workflow with retries, a fallback model and a cost budget. CI kills the worker halfway; the run still counts every question once.
-  - [gpu-fleet-scheduling](https://github.com/zuhalsicim/gpu-fleet-scheduling): does knowing the GPU type pay when scheduling a mixed fleet? A simulator replaying Alibaba's 2020 GPU cluster trace, checked against queueing theory first: on the trace's own fleet, type-aware placement cuts mean job completion time by 53 %.
-- **Before:** co-designed, remotely with a team in New York, an algorithm that finds the business processes hidden in 50,000 emails. Bachelor thesis on which LLM techniques really work for text-to-SQL: [Text-2-SQL](https://github.com/zuhalsicim/Text-2-SQL).
-- **For fun:** physics and mathematics, competitive programming, game jams ([ChessMania](https://github.com/zuhalsicim/ChessMania) and its [minimax opponent](https://github.com/zuhalsicim/ChessBot)), Kaggle hackathons ([insect species](https://github.com/zuhalsicim/Insect_Species_Classification)).
+At work I build LLM systems that customers use: agents that call tools over MCP, evals that run in CI on every change, and open models we serve ourselves with vLLM on our own GPUs.
 
-Marburg, Germany · [LinkedIn](https://www.linkedin.com/in/zuhal-sicim-70908b167)
+On my own I take one question and measure it until the answer holds up:
+
+- [sql-under-compression](https://github.com/zuhalsicim/sql-under-compression): does 4-bit hurt a code model? Yes. It costs 3.2 points on all 1,034 Spider questions (p < 0.001). A 200-question run didn't show it.
+- [gpu-fleet-scheduling](https://github.com/zuhalsicim/gpu-fleet-scheduling): I replayed Alibaba's 6,742-GPU cluster trace. Sending each job to its fastest free GPU type cuts mean completion time by 53 %, and almost none of that comes from shorter queues.
+- [cooling-surrogate](https://github.com/zuhalsicim/cooling-surrogate): a neural net that answers a cooling simulation 1,266 times faster than the solver. Its int8 copy passed every error threshold and still broke physics in 749 of 1,000 cases, so the release gate blocked it.
+- [mixed-precision-stencils](https://github.com/zuhalsicim/mixed-precision-stencils): in a climate-style stencil, float32 silently drops 84.5 % of small updates. Storing the deviation from 288 K instead of the temperature fixes it.
+- [tenant-guard](https://github.com/zuhalsicim/tenant-guard): I attacked my own multi-tenant API 252 times. With only the app filter, 108 got through. With Postgres row-level security underneath, none did.
+
+Smaller ones: [table-aware-chunking](https://github.com/zuhalsicim/table-aware-chunking), [retrieval-model-choice](https://github.com/zuhalsicim/retrieval-model-choice), [masking-roundtrip](https://github.com/zuhalsicim/masking-roundtrip), [resumable-eval](https://github.com/zuhalsicim/resumable-eval), [release-gate](https://github.com/zuhalsicim/release-gate). My bachelor thesis on text-to-SQL: [Text-2-SQL](https://github.com/zuhalsicim/Text-2-SQL).
+
+Before all this I co-designed, with a team in New York, an algorithm that finds the business processes hidden in 50,000 emails.
+
+I wanted to be a physicist and still read physics and maths for fun. I also wrote a chess game with its own minimax bot ([ChessMania](https://github.com/zuhalsicim/ChessMania), [ChessBot](https://github.com/zuhalsicim/ChessBot)).
+
+[LinkedIn](https://www.linkedin.com/in/zuhal-sicim-70908b167)
