@@ -1,4 +1,4 @@
-I'm Zuhal, an ML engineer near Marburg, Germany. I build LLM systems at work, and in my own time I take one question and measure it until the answer holds up.
+I'm Zuhal Karadavut (born Sicim, hence the username), an ML engineer near Marburg, Germany. I build LLM systems at work, and in my own time I take one question and measure it until the answer holds up.
 
 - Merged into llama.cpp: [#33312](https://github.com/ggml-org/llama.cpp/pull/33312). The GGUF converter used to dequantize per-channel FP8 weights without a word. Now it warns.
 - 4-bit costs Qwen2.5-Coder-1.5B 3.2 points on all 1,034 Spider questions (59 lost, 26 gained, p < 0.001). My first run with 200 questions could not see it. [sql-under-compression](https://github.com/zuhalsicim/sql-under-compression), [CI run](https://github.com/zuhalsicim/sql-under-compression/actions/runs/45529640714), [every answer](https://huggingface.co/datasets/ZuhalSicim/sql-under-compression)
@@ -26,4 +26,4 @@ I wanted to be a physicist and still read physics and maths for fun. [differenti
 
 My bachelor thesis on text-to-SQL for hospital data: [Text-2-SQL](https://github.com/zuhalsicim/Text-2-SQL). Before all this I co-designed, with a team in New York, an algorithm that finds the business processes hidden in 50,000 emails. I also wrote a chess game with its own minimax bot ([ChessMania](https://github.com/zuhalsicim/ChessMania), [ChessBot](https://github.com/zuhalsicim/ChessBot)).
 
-[Site and CV](https://zuhalsicim.github.io), [LinkedIn](https://www.linkedin.com/in/zuhal-sicim-70908b167), [Hugging Face](https://huggingface.co/ZuhalSicim)
+[Site and CV](https://zuhalsicim.github.io), [LinkedIn](https://www.linkedin.com/in/zuhal-sicim-70908b167), [XING](https://www.xing.com/profile/Zuhal_Karadavut), [Hugging Face](https://huggingface.co/ZuhalSicim), [DEV](https://dev.to/zuhalsicim)
