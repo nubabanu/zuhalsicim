@@ -1,6 +1,6 @@
 I'm Zuhal Karadavut (born Sicim, hence the username), an ML engineer near Marburg, Germany. I build LLM systems at work, and in my own time I take one question and measure it until the answer holds up.
 
-Every result below, each number linked to its proof, is on one page: [zuhalsicim.github.io](https://zuhalsicim.github.io). Open to remote work or to moving within Germany.
+Every result below, each number linked to its proof, is on one page: [zuhalsicimkaradavut.com](https://zuhalsicimkaradavut.com). Open to remote work or to moving within Germany.
 
 - Merged into llama.cpp: [#33312](https://github.com/ggml-org/llama.cpp/pull/33312). The GGUF converter used to dequantize per-channel FP8 weights without a word. Now it warns.
 - Merged into SciPy: [#26906](https://github.com/scipy/scipy/pull/26906). `odeint` with `full_output=True` crashed on an empty `t`, because it sized its step arrays as `len(t) - 1`. Reported in 2020, fixed with one line and a regression test.
@@ -30,4 +30,4 @@ I wanted to be a physicist and still read physics and maths for fun. [differenti
 
 My bachelor thesis on text-to-SQL for hospital data: [Text-2-SQL](https://github.com/zuhalsicim/Text-2-SQL). Before all this I co-designed, with a team in New York, an algorithm that finds the business processes hidden in 50,000 emails. I also wrote a chess game with its own minimax bot ([ChessMania](https://github.com/zuhalsicim/ChessMania), [ChessBot](https://github.com/zuhalsicim/ChessBot)).
 
-[Site and CV](https://zuhalsicim.github.io), [LinkedIn](https://www.linkedin.com/in/zuhal-sicim-70908b167), [XING](https://www.xing.com/profile/Zuhal_Karadavut), [Hugging Face](https://huggingface.co/ZuhalSicim), [DEV](https://dev.to/zuhalsicim)
+[Site and CV](https://zuhalsicimkaradavut.com), [LinkedIn](https://www.linkedin.com/in/zuhal-sicim-70908b167), [XING](https://www.xing.com/profile/Zuhal_Karadavut), [Hugging Face](https://huggingface.co/ZuhalSicim), [DEV](https://dev.to/zuhalsicim)
