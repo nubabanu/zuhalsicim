@@ -1,5 +1,7 @@
 I'm Zuhal Karadavut (born Sicim, hence the username), an ML engineer near Marburg, Germany. I build LLM systems at work, and in my own time I take one question and measure it until the answer holds up.
 
+Every result below, each number linked to its proof, is on one page: [zuhalsicim.github.io](https://zuhalsicim.github.io). Open to remote work or to moving within Germany.
+
 - Merged into llama.cpp: [#33312](https://github.com/ggml-org/llama.cpp/pull/33312). The GGUF converter used to dequantize per-channel FP8 weights without a word. Now it warns.
 - 4-bit costs Qwen2.5-Coder-1.5B 3.2 points on all 1,034 Spider questions (59 lost, 26 gained, p < 0.001). My first run with 200 questions could not see it. [sql-under-compression](https://github.com/zuhalsicim/sql-under-compression), [CI run](https://github.com/zuhalsicim/sql-under-compression/actions/runs/45529640714), [every answer](https://huggingface.co/datasets/ZuhalSicim/sql-under-compression)
 - On a replay of Alibaba's 6,742-GPU trace, sending each job to its fastest free GPU type cuts mean completion time by 53 % at benchmark GPU speeds. Then I checked those speeds against the trace's own repeated jobs: an old GPU took 1.01 times as long as a P100, not the 3.1 the benchmarks predict, and the gain falls to a few percent. [gpu-fleet-scheduling](https://github.com/zuhalsicim/gpu-fleet-scheduling), [results](https://github.com/zuhalsicim/gpu-fleet-scheduling/blob/main/results/main.json), [calibration](https://github.com/zuhalsicim/gpu-fleet-scheduling#calibration-does-the-trace-show-the-assumed-speeds)
