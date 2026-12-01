@@ -2,7 +2,7 @@ I'm **Zuhal Karadavut** (née **Zuhal Sicim** · handles: `zuhalsicim`, `ZuhalSi
 
 At work I build and run LLM systems in production (`Python`, `FastAPI`, `Pydantic`, `PostgreSQL`, `PyTorch`, `JAX`, `LangChain`, `LangGraph`, `RAG`, agent tools over `MCP`, `CI evaluation`, and quantized open models served with `vLLM` on `Kubernetes` / `OpenShift`). In my own time I take one question and measure it until the answer holds up.
 
-Every result below, each number linked to its proof, is on one page: **[zuhalsicimkaradavut.com](https://zuhalsicimkaradavut.com)** ([Deutsch](https://zuhalsicimkaradavut.com/de/) · [CV PDF](https://zuhalsicimkaradavut.com/Zuhal_Karadavut_CV.pdf) · [ORCID 0009-0008-0228-3282](https://orcid.org/0009-0008-0228-3282)). Languages: German C2 (DSH-3), English C1, Turkish native.
+Every result below, each number linked to its proof, is on one page: **[zuhalsicimkaradavut.com](https://zuhalsicimkaradavut.com)** ([Deutsch](https://zuhalsicimkaradavut.com/de/) · [CV PDF](https://zuhalsicimkaradavut.com/Zuhal_Karadavut_CV.pdf) · [Lebenslauf PDF](https://zuhalsicimkaradavut.com/Zuhal_Karadavut_Lebenslauf.pdf) · [ORCID 0009-0008-0228-3282](https://orcid.org/0009-0008-0228-3282)). Languages: German C2 (DSH-3), English C1, Turkish native.
 
 | Area | Verified result | Proof |
 | :--- | :--- | :--- |
