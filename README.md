@@ -19,40 +19,40 @@
   <a href="https://github.com/marketplace/actions/release-gate-for-model-evals"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/marketplace-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/links/marketplace-light.svg"><img alt="GitHub Action" src="./assets/links/marketplace-light.svg" height="25"></picture></a>
 </p>
 
-> **Zuhal Karadavut** *(née Sicim)*: AI & ML Systems Engineer in Germany building production **vLLM** serving, custom **CUDA** decode kernels, statistical CI eval gates (`release-gate`), and physics-grounded **MCP** tools. Merged upstream fixes in **llama.cpp**, **SciPy**, **PhiFlow**, **ClickHouse**, and **solver-benchmark**. Open to AI & ML Systems roles (Remote / DE).
+> Hi, I'm **Zuhal Karadavut** *(née Sicim)*, an AI & ML systems engineer in Germany. At work I run production **vLLM** serving on Kubernetes, build **MCP** agent tools, and maintain CI eval gates. On my own time I test things until they break and write down what actually happened. Open to AI & ML Systems roles (Remote / DE).
 
 <table>
 <tr>
-<td valign="top" width="54%">
+<td valign="top" width="55%">
 
-#### What I measure & build
+#### What I built & what surprised me
 
-- **[int4-gemv-cuda](https://github.com/zuhalsicim/int4-gemv-cuda)**<br>
-  Hand-written 4-bit CUDA decode kernel: **1,289 GB/s** (**3.57x** over fp16 cuBLAS) on RTX PRO 6000 Blackwell and **199 GB/s** on Tesla T4; 10x lower error than PyTorch `tinygemm`.
-- **[spec-decode-under-load](https://github.com/zuhalsicim/spec-decode-under-load)**<br>
-  82 A100-40GB `vLLM` runs on Qwen3-8B: EAGLE-3 hits **2.03x** at c1 and pays up to 112 in flight; `VLLM_BATCH_INVARIANT=1` gives **1,034/1,034** exact SQL parity.
 - **[sql-under-compression](https://github.com/zuhalsicim/sql-under-compression)** · **[release-gate](https://github.com/zuhalsicim/release-gate)**<br>
-  4-bit costs **-3.2 pts** across 1,034 Spider queries (p < 0.001, missed at n=200) and uses more RAM than 5-bit (2.03 vs 1.56 GB). Shipped as `zuhalsicim/release-gate@v1`.
-- **[sim-tools-mcp](https://github.com/zuhalsicim/sim-tools-mcp)** · **[tenant-guard](https://github.com/zuhalsicim/tenant-guard)** · **[table-aware-chunking](https://github.com/zuhalsicim/table-aware-chunking)**<br>
-  **0 / 694** unsafe surrogate calls leaked over MCP; **0 / 252** cross-tenant leaks with PostgreSQL RLS + Keycloak (0.607 ms p50); **+11.7** Recall@5 on FinQA tables.
-- **[Scientia Finita](https://scientia-finita.github.io)** *(finite-state experiments)*<br>
-  55 constructive Lean 4 theorems (0 sorry), **182.11 Gcells/s** Rust SWAR automaton, **251.1 GB/s** (3.69x) Llama-70B int4 on L4, WebGPU lab & technical write-up.
+  200 eval questions made 4-bit look like noise; all 1,034 Spider queries proved a real **-3.2 pt** drop, and 4-bit somehow used *more* RAM than 5-bit due to `llama.cpp` repacking. Turned that exact sign test into `zuhalsicim/release-gate@v1`.
+- **[spec-decode-under-load](https://github.com/zuhalsicim/spec-decode-under-load)**<br>
+  Tested `vLLM` speculative decoding on an A100 up to 128 requests in flight. Surprise: the 0.6B draft model had the highest acceptance rate and still slowed down *every* load; EAGLE-3 hit **2.03x** at load 1 and stayed bit-exact on all 1,034 SQL prompts.
+- **[int4-gemv-cuda](https://github.com/zuhalsicim/int4-gemv-cuda)**<br>
+  Wrote a 4-bit CUDA decode kernel from scratch to see how close I could get to Blackwell's memory ceiling. Hit **1,289 GB/s** (3.57x over fp16 cuBLAS) with 10x lower error than PyTorch `tinygemm`; past batch 8, Tensor Cores win.
+- **[tenant-guard](https://github.com/zuhalsicim/tenant-guard)** · **[sim-tools-mcp](https://github.com/zuhalsicim/sim-tools-mcp)** · **[table-aware-chunking](https://github.com/zuhalsicim/table-aware-chunking)**<br>
+  Attacked my own multi-tenant FastAPI backend 252 times: app query filters leaked 108 times, PostgreSQL RLS + Keycloak leaked **0**. Also shipped a physics-gated MCP server and a chunker that stopped cutting financial tables in half.
+- **[Scientia Finita](https://scientia-finita.github.io)** *(formal verification & low-level side project)*<br>
+  55 constructive Lean 4 proofs of my own numerical and gating invariants (0 `sorry`), a reversible Rust SWAR automaton, and a small WebGPU lab.
 
 </td>
-<td valign="top" width="46%">
+<td valign="top" width="45%">
 
 #### Merged upstream fixes
 
 - [ggml-org/llama.cpp#33312](https://github.com/ggml-org/llama.cpp/pull/33312)<br>
-  Warn when GGUF converter silently dequantizes per-channel FP8 weights
+  The GGUF converter silently dequantized per-channel FP8 weights and bloated output files; now it warns.
 - [scipy/scipy#26906](https://github.com/scipy/scipy/pull/26906)<br>
-  Fix 2020 `odeint` crash on empty `t` with `full_output=True`
+  Fixed a 2020 `odeint` crash when `t` is empty and `full_output=True`.
 - [tum-pbs/PhiFlow#219](https://github.com/tum-pbs/PhiFlow/pull/219)<br>
-  Fix RK4 stage-4 bug restoring 4th-order fluid convergence (3.05 to 4.06)
+  Caught an RK4 stage-4 bug that dropped 4th-order fluid convergence down to 3rd order.
 - [ClickHouse/mcp-clickhouse#275](https://github.com/ClickHouse/mcp-clickhouse/pull/275)<br>
-  FastMCP Keycloak OAuth env loader + 26 tests
+  Added FastMCP Keycloak OAuth env loading with 26 tests.
 - [solver-benchmark#691](https://github.com/open-energy-transition/solver-benchmark/pull/691)<br>
-  Filter legacy reference rows corrupting solver checks
+  Filtered out legacy reference rows that were silently corrupting solver checks.
 
 #### Interactive labs & writing
 
@@ -86,4 +86,4 @@
 
 </details>
 
-*I take one empirical question and measure it until the answer holds up. Before ML systems, I co-designed an algorithm with a team in New York that uncovers hidden business processes inside 50,000 emails. [Lebenslauf (DE)](https://zuhalsicimkaradavut.com/Zuhal_Karadavut_Lebenslauf.pdf)*
+*Before ML systems, I co-designed an algorithm with a team in New York that uncovers hidden business processes inside 50,000 emails. [Lebenslauf (DE)](https://zuhalsicimkaradavut.com/Zuhal_Karadavut_Lebenslauf.pdf)*
