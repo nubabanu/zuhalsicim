@@ -33,10 +33,10 @@
   82 A100-40GB `vLLM` runs on Qwen3-8B: EAGLE-3 hits **2.03x** at c1 and pays up to 112 in flight; `VLLM_BATCH_INVARIANT=1` gives **1,034/1,034** exact SQL parity.
 - **[sql-under-compression](https://github.com/zuhalsicim/sql-under-compression)** · **[release-gate](https://github.com/zuhalsicim/release-gate)**<br>
   4-bit costs **-3.2 pts** across 1,034 Spider queries (p < 0.001, missed at n=200) and uses more RAM than 5-bit (2.03 vs 1.56 GB). Shipped as `zuhalsicim/release-gate@v1`.
-- **[Scientia Finita](https://scientia-finita.github.io)** ([DOI](https://doi.org/10.5281/zenodo.24733979))<br>
-  55 Lean 4 theorems (0 sorry), **182.11 Gcells/s** Rust SWAR, **251.1 GB/s** (3.69x) Llama-70B int4 on L4, 60 FPS WebGPU lab & 8-page monograph.
 - **[sim-tools-mcp](https://github.com/zuhalsicim/sim-tools-mcp)** · **[tenant-guard](https://github.com/zuhalsicim/tenant-guard)** · **[table-aware-chunking](https://github.com/zuhalsicim/table-aware-chunking)**<br>
   **0 / 694** unsafe surrogate calls leaked over MCP; **0 / 252** cross-tenant leaks with PostgreSQL RLS + Keycloak (0.607 ms p50); **+11.7** Recall@5 on FinQA tables.
+- **[Scientia Finita](https://scientia-finita.github.io)** *(finite-state experiments)*<br>
+  55 constructive Lean 4 theorems (0 sorry), **182.11 Gcells/s** Rust SWAR automaton, **251.1 GB/s** (3.69x) Llama-70B int4 on L4, WebGPU lab & technical write-up.
 
 </td>
 <td valign="top" width="46%">
