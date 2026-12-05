@@ -84,4 +84,4 @@
 
 </details>
 
-*I wanted to be a physicist and still read physics and maths for fun. Before all this, I co-designed an algorithm with a team in New York that uncovers hidden business processes inside 50,000 emails. [Lebenslauf (DE)](https://zuhalsicimkaradavut.com/Zuhal_Karadavut_Lebenslauf.pdf)*
+*I work in CS because the frontier of physics and science increasingly runs on compute, kernels, and verifiable software. Before ML systems, I co-designed an algorithm with a team in New York that uncovers hidden business processes inside 50,000 emails. [Lebenslauf (DE)](https://zuhalsicimkaradavut.com/Zuhal_Karadavut_Lebenslauf.pdf)*
