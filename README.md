@@ -19,6 +19,8 @@
   <a href="https://github.com/marketplace/actions/release-gate-for-model-evals"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/marketplace-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/links/marketplace-light.svg"><img alt="GitHub Action" src="./assets/links/marketplace-light.svg" height="25"></picture></a>
 </p>
 
+> **Zuhal Karadavut** *(née Sicim)*: AI & ML Systems Engineer in Germany building production **vLLM** serving, custom **CUDA** decode kernels, statistical CI eval gates (`release-gate`), and physics-grounded **MCP** tools. Merged upstream fixes in **llama.cpp**, **SciPy**, **PhiFlow**, **ClickHouse**, and **solver-benchmark**. Open to AI & ML Systems roles (Remote / DE).
+
 <table>
 <tr>
 <td valign="top" width="54%">
