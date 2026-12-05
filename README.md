@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://zuhalsicimkaradavut.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg?v=2">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg?v=2">
-      <img alt="Zuhal Karadavut - AI &amp; ML Systems Engineer" src="./assets/header-light.svg?v=2" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+      <img alt="Zuhal Karadavut - AI &amp; ML Systems Engineer" src="./assets/hero-light.svg" width="100%">
     </picture>
   </a>
 </p>
@@ -86,4 +86,4 @@
 
 </details>
 
-*I work in CS because the frontier of physics and science increasingly runs on compute, kernels, and verifiable software. Before ML systems, I co-designed an algorithm with a team in New York that uncovers hidden business processes inside 50,000 emails. [Lebenslauf (DE)](https://zuhalsicimkaradavut.com/Zuhal_Karadavut_Lebenslauf.pdf)*
+*I take one empirical question and measure it until the answer holds up. Before ML systems, I co-designed an algorithm with a team in New York that uncovers hidden business processes inside 50,000 emails. [Lebenslauf (DE)](https://zuhalsicimkaradavut.com/Zuhal_Karadavut_Lebenslauf.pdf)*
