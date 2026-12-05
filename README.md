@@ -1,8 +1,23 @@
-### Zuhal Karadavut
+<p align="center">
+  <a href="https://zuhalsicimkaradavut.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+      <img alt="Zuhal Karadavut - AI &amp; ML Systems Engineer" src="./assets/header-light.svg" width="100%">
+    </picture>
+  </a>
+</p>
 
-AI & ML Systems Engineer in Germany *(née Sicim)*. At work I build and run production LLM systems (4-GPU `vLLM` on Kubernetes, passage-cited MCP agents, CI eval gates). On my own time, **I take one empirical question and measure it until the answer holds up.**
-
-[zuhalsicimkaradavut.com](https://zuhalsicimkaradavut.com) · [CV (EN)](https://zuhalsicimkaradavut.com/Zuhal_Karadavut_CV.pdf) · [Lebenslauf (DE)](https://zuhalsicimkaradavut.com/Zuhal_Karadavut_Lebenslauf.pdf) · [Hugging Face](https://huggingface.co/ZuhalSicim) · [X](https://x.com/zuhalsicim) · [LinkedIn](https://www.linkedin.com/in/zuhal-sicim-70908b167) · [ORCID](https://orcid.org/0009-0008-0228-3282) · [PyPI](https://pypi.org/user/zuhalsicim/)
+<p align="center">
+  <a href="https://zuhalsicimkaradavut.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/site-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/links/site-light.svg"><img alt="zuhalsicimkaradavut.com" src="./assets/links/site-light.svg" height="28"></picture></a>&nbsp;
+  <a href="https://zuhalsicimkaradavut.com/Zuhal_Karadavut_CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/cv-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/links/cv-light.svg"><img alt="CV (EN)" src="./assets/links/cv-light.svg" height="28"></picture></a>&nbsp;
+  <a href="https://huggingface.co/ZuhalSicim"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/hf-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/links/hf-light.svg"><img alt="Hugging Face" src="./assets/links/hf-light.svg" height="28"></picture></a>&nbsp;
+  <a href="https://x.com/zuhalsicim"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/x-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/links/x-light.svg"><img alt="@zuhalsicim on X" src="./assets/links/x-light.svg" height="28"></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/zuhal-sicim-70908b167"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/links/linkedin-light.svg"><img alt="LinkedIn" src="./assets/links/linkedin-light.svg" height="28"></picture></a>&nbsp;
+  <a href="https://orcid.org/0009-0008-0228-3282"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/orcid-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/links/orcid-light.svg"><img alt="ORCID" src="./assets/links/orcid-light.svg" height="28"></picture></a>&nbsp;
+  <a href="https://pypi.org/user/zuhalsicim/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/pypi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/links/pypi-light.svg"><img alt="PyPI" src="./assets/links/pypi-light.svg" height="28"></picture></a>&nbsp;
+  <a href="https://github.com/marketplace/actions/release-gate-for-model-evals"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/marketplace-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/links/marketplace-light.svg"><img alt="GitHub Action" src="./assets/links/marketplace-light.svg" height="28"></picture></a>
+</p>
 
 <table>
 <tr>
@@ -69,4 +84,4 @@ AI & ML Systems Engineer in Germany *(née Sicim)*. At work I build and run prod
 
 </details>
 
-*I wanted to be a physicist and still read physics and maths for fun. Before all this, I co-designed an algorithm with a team in New York that uncovers hidden business processes inside 50,000 emails. German C2 (DSH-3) · English C1 · Turkish native.*
+*I wanted to be a physicist and still read physics and maths for fun. Before all this, I co-designed an algorithm with a team in New York that uncovers hidden business processes inside 50,000 emails. [Lebenslauf (DE)](https://zuhalsicimkaradavut.com/Zuhal_Karadavut_Lebenslauf.pdf)*
