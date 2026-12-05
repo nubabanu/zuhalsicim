@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://zuhalsicimkaradavut.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-      <img alt="Zuhal Karadavut - AI &amp; ML Systems Engineer" src="./assets/header-light.svg" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg?v=2">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg?v=2">
+      <img alt="Zuhal Karadavut - AI &amp; ML Systems Engineer" src="./assets/header-light.svg?v=2" width="100%">
     </picture>
   </a>
 </p>
