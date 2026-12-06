@@ -27,6 +27,8 @@
 
 #### What I built & what surprised me
 
+- **[tunnel-taught](https://github.com/zuhalsicim/tunnel-taught)** · **[live browser wind tunnel](https://zuhalsicimkaradavut.com/tunnel-taught/)**<br>
+  2D lattice-Boltzmann wind tunnel in Python/NVIDIA Warp (`2,455M` cell updates/sec on T4) and browser WebGPU/WGSL. Tested 23 AI designers across 66 scored attempts (623 answers): 1 attempt ranked Grok 4.7 2nd, 3 attempts dropped it to 9th, and web/code tools did not beat plain text.
 - **[sql-under-compression](https://github.com/zuhalsicim/sql-under-compression)** · **[release-gate](https://github.com/zuhalsicim/release-gate)**<br>
   200 eval questions made 4-bit look like noise; all 1,034 Spider queries proved a real **-3.2 pt** drop, and 4-bit somehow used *more* RAM than 5-bit due to `llama.cpp` repacking. Turned that exact sign test into `zuhalsicim/release-gate@v1`.
 - **[spec-decode-under-load](https://github.com/zuhalsicim/spec-decode-under-load)**<br>
@@ -56,10 +58,10 @@
 
 #### Interactive labs & writing
 
-- [GPU Inference Lab](https://huggingface.co/spaces/ZuhalSicim/gpu-inference-lab) · [Release Gate App](https://huggingface.co/spaces/ZuhalSicim/release-gate)
-- [1,034 Spider Answers](https://huggingface.co/spaces/ZuhalSicim/sql-under-compression-explorer) · [Scientia Finita WebGPU](https://scientia-finita.github.io)
-- [Speculative Decoding on A100 & Blackwell CUDA](https://huggingface.co/blog/ZuhalSicim/speculative-decoding-under-load-a100)
-- [The 4-Bit Loss 200 Questions Could Not See](https://huggingface.co/blog/ZuhalSicim/4-bit-loss-200-questions-could-not-see)
+- [Tunnel-Taught WebGPU](https://zuhalsicimkaradavut.com/tunnel-taught/) · [Scientia Finita WebGPU](https://scientia-finita.github.io)
+- [GPU Inference Lab](https://huggingface.co/spaces/ZuhalSicim/gpu-inference-lab) · [Release Gate App](https://huggingface.co/spaces/ZuhalSicim/release-gate) · [1,034 Spider Answers](https://huggingface.co/spaces/ZuhalSicim/sql-under-compression-explorer)
+- [Speculative Decoding on A100 & Blackwell CUDA](https://huggingface.co/blog/ZuhalSicim/speculative-decoding-under-load-a100) · [The 4-Bit Loss 200 Questions Could Not See](https://huggingface.co/blog/ZuhalSicim/4-bit-loss-200-questions-could-not-see)
+- Also writing on [DEV.to](https://dev.to/zuhalsicim) · [Medium](https://medium.com/@sicimzuhal) · [Bluesky](https://bsky.app/profile/zuhalsicimkaradavut.com)
 
 </td>
 </tr>
