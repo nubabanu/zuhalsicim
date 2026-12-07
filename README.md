@@ -69,13 +69,14 @@
 </table>
 
 <details>
-<summary><b>Open upstream PRs in review (21) &amp; full project index</b></summary>
+<summary><b>Open upstream PRs in review (22) &amp; full project index</b></summary>
 
 #### Open upstream PRs
 - [NVIDIA/warp#2485](https://github.com/NVIDIA/warp/pull/2485), [#2504](https://github.com/NVIDIA/warp/pull/2504) & [#2527](https://github.com/NVIDIA/warp/pull/2527): CUDA graph-capturable fixed-step iterative refinement in `KrylovSolve`, direct `u`-suffixed `wp::uint32` literal codegen, and CUDA APIC capture recording for `Mesh.refit()` / `Mesh.points` / `Mesh.velocities`
 - [patrick-kidger/diffrax#811](https://github.com/patrick-kidger/diffrax/pull/811): snap `ClipStepSizeController` steps ending within a few ULP of `step_ts` or `prevbefore(jump_ts)` onto the target to prevent sliver steps
 - [tum-pbs/PhiFlow#222](https://github.com/tum-pbs/PhiFlow/pull/222) & [#223](https://github.com/tum-pbs/PhiFlow/pull/223): physical grid spacing `field.dx` in `diffuse.fourier`, and fixing order-6 implicit finite differences (`laplace` and `spatial_gradient`)
 - [proximafusion/raytrax#110](https://github.com/proximafusion/raytrax/pull/110): avoid power-series cancellation blowup in `jv_jax` and `jv_series_q` at large arguments
+- [instadeepai/winnow#318](https://github.com/instadeepai/winnow/pull/318): verify precursor m/z agreement after joining mzTab PSMs to spectra so regenerated or reordered MGF files cannot silently corrupt scores
 - [SonarSource/sonar-scanner-cargo#83](https://github.com/SonarSource/sonar-scanner-cargo/pull/83): harden archive extraction against leaf-symlink overwrites and entry-order symlink escape chains (approved)
 - [daisytuner/docc#1314](https://github.com/daisytuner/docc/pull/1314): pass DOCC compiler plugin options with `--pass-plugin-arg` on LLVM 24+
 - [ggml-org/llama.cpp#33624](https://github.com/ggml-org/llama.cpp/pull/33624): circular `GGML_OP_PAD` `wrap_around` non-negative modulo index fix across CUDA, CPU, Vulkan, Metal and WebGPU
