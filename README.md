@@ -27,7 +27,7 @@
 
 #### Selected work
 
-- **[tunnel-taught](https://github.com/zuhalsicim/tunnel-taught)** · **[live browser wind tunnel](https://zuhalsicimkaradavut.com/tunnel-taught/)** · **[trained model](https://huggingface.co/ZuhalSicim/tunnel-taught-lfm3-designer)** · **[try the designer](https://huggingface.co/spaces/ZuhalSicim/tunnel-taught-designer-demo)**<br>
+- **[tunnel-taught](https://github.com/zuhalsicim/tunnel-taught)** · **[live browser wind tunnel](https://zuhalsicimkaradavut.com/tunnel-taught/)** · **[trained model](https://huggingface.co/ZuhalSicim/tunnel-taught-lfm3-designer)** · **[try the designer](https://huggingface.co/spaces/ZuhalSicim/tunnel-taught-designer-demo)** · **[open leaderboard](https://huggingface.co/spaces/ZuhalSicim/tunnel-taught-board)**<br>
   A GPU wind tunnel (lattice Boltzmann on NVIDIA Warp and WebGPU, validated against the Schaefer and Turek benchmark) that grades AI models on a drag design exam. I trained LFM3-1.7B with SFT and GRPO on the simulated drag alone: median drag 1.103 over 10 attempts, the lowest of 25 AI designers on the board (best frontier model 1.105, bare cargo 1.509), for USD 5.82 of paid compute.
 - **[Scientia Finita](https://scientia-finita.github.io)** · **[GitHub org](https://github.com/Scientia-finita)**<br>
   Paired constructive Lean 4 proofs with a bit-parallel Rust engine and WebGPU renderer for a discrete dynamical system.
