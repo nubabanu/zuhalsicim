@@ -13,6 +13,7 @@
   <a href="https://zuhalsicimkaradavut.com/Zuhal_Karadavut_CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/cv-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/links/cv-light.svg"><img alt="CV (EN)" src="./assets/links/cv-light.svg" height="25"></picture></a>
   <a href="https://huggingface.co/ZuhalSicim"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/hf-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/links/hf-light.svg"><img alt="Hugging Face" src="./assets/links/hf-light.svg" height="25"></picture></a>
   <a href="https://x.com/zuhalsicim"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/x-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/links/x-light.svg"><img alt="@zuhalsicim on X" src="./assets/links/x-light.svg" height="25"></picture></a>
+  <a href="https://bsky.app/profile/zuhalsicimkaradavut.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/bluesky-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/links/bluesky-light.svg"><img alt="Bluesky" src="./assets/links/bluesky-light.svg" height="25"></picture></a>
   <a href="https://www.linkedin.com/in/zuhal-sicim-70908b167"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/links/linkedin-light.svg"><img alt="LinkedIn" src="./assets/links/linkedin-light.svg" height="25"></picture></a>
   <a href="https://orcid.org/0009-0008-0228-3282"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/orcid-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/links/orcid-light.svg"><img alt="ORCID" src="./assets/links/orcid-light.svg" height="25"></picture></a>
   <a href="https://pypi.org/user/zuhalsicim/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/pypi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/links/pypi-light.svg"><img alt="PyPI" src="./assets/links/pypi-light.svg" height="25"></picture></a>
@@ -35,10 +36,10 @@
   Isolated a floating-point failure mode in a climate stencil where float32 precision silently dropped most small state updates, and implemented fixed-step iterative refinement for NVIDIA Warp Krylov solves.
 - **[cooling-surrogate](https://github.com/zuhalsicim/cooling-surrogate)** · **[sim-tools-mcp](https://github.com/zuhalsicim/sim-tools-mcp)**<br>
   Built a neural thermal surrogate with a physics gate that catches quantized models breaking conservation laws after standard error metrics pass.
-- **[differentiable-optics](https://github.com/zuhalsicim/differentiable-optics)**<br>
-  Built a JAX wave-optics simulator that optimizes phase masks with exact gradients.
-- **[tenant-guard](https://github.com/zuhalsicim/tenant-guard)** · **[Text-2-SQL](https://github.com/zuhalsicim/Text-2-SQL)**<br>
-  Built PostgreSQL row-level security isolation with Keycloak token verification, alongside a B.Sc. thesis on clinical text-to-SQL over the MIMIC-IV dataset.
+- **[differentiable-optics](https://github.com/zuhalsicim/differentiable-optics)** · **[sparse-tomography-lab](https://github.com/zuhalsicim/sparse-tomography-lab)** · **[live Space](https://huggingface.co/spaces/ZuhalSicim/sparse-tomography-lab)**<br>
+  Built a JAX wave-optics simulator optimizing phase masks with exact gradients, and a sparse-angle 2D tomography lab showing a measurement-consistency gate catching defect erasure in a learned reconstructor.
+- **[lean4-sql-rewrite-guard](https://github.com/zuhalsicim/lean4-sql-rewrite-guard)** · **[tenant-guard](https://github.com/zuhalsicim/tenant-guard)** · **[Text-2-SQL](https://github.com/zuhalsicim/Text-2-SQL)**<br>
+  Machine-checked Lean 4 proofs and a SQLite schema gate for SQL three-valued logic rewrites and PostgreSQL row-level security isolation, alongside a B.Sc. thesis on clinical text-to-SQL over MIMIC-IV.
 
 </td>
 <td valign="top" width="45%">
@@ -58,7 +59,8 @@
 
 #### Interactive labs & writing
 
-- [Tunnel-Taught WebGPU](https://zuhalsicimkaradavut.com/tunnel-taught/) · [Tunnel-Taught official desk](https://huggingface.co/spaces/ZuhalSicim/tunnel-taught-desk) · [Scientia Finita WebGPU](https://scientia-finita.github.io) · [Cooling Surrogate](https://huggingface.co/spaces/ZuhalSicim/cooling-surrogate)
+- [Tunnel-Taught WebGPU](https://zuhalsicimkaradavut.com/tunnel-taught/) · [Sparse Tomography Lab](https://huggingface.co/spaces/ZuhalSicim/sparse-tomography-lab) · [Float32 Microscope](https://zuhalsicimkaradavut.com/float32/) · [SQL 3VL Sandbox](https://zuhalsicimkaradavut.com/sql-null/) · [Five Judge Bugs](https://zuhalsicimkaradavut.com/five-judge-bugs/)
+- [Tunnel-Taught official desk](https://huggingface.co/spaces/ZuhalSicim/tunnel-taught-desk) · [Scientia Finita WebGPU](https://scientia-finita.github.io) · [Cooling Surrogate](https://huggingface.co/spaces/ZuhalSicim/cooling-surrogate)
 - Full write-ups and provenance links at [zuhalsicimkaradavut.com](https://zuhalsicimkaradavut.com)
 - [GPU Inference Lab](https://huggingface.co/spaces/ZuhalSicim/gpu-inference-lab) · [Release Gate App](https://huggingface.co/spaces/ZuhalSicim/release-gate) · [1,034 Spider Answers](https://huggingface.co/spaces/ZuhalSicim/sql-under-compression-explorer)
 - [Speculative Decoding on A100 & Blackwell CUDA](https://huggingface.co/blog/ZuhalSicim/speculative-decoding-under-load-a100) · [The 4-Bit Loss 200 Questions Could Not See](https://huggingface.co/blog/ZuhalSicim/4-bit-loss-200-questions-could-not-see)
