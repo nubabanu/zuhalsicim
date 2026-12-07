@@ -27,8 +27,8 @@
 
 #### Selected work
 
-- **[tunnel-taught](https://github.com/zuhalsicim/tunnel-taught)** · **[live browser wind tunnel](https://zuhalsicimkaradavut.com/tunnel-taught/)**<br>
-  Built a 2D lattice-Boltzmann fluid solver on NVIDIA Warp and WebGPU, validated against the Schaefer and Turek cylinder benchmark, to test aerodynamic shape generation and measure how sub-cell grid discretization affects drag rankings.
+- **[tunnel-taught](https://github.com/zuhalsicim/tunnel-taught)** · **[live browser wind tunnel](https://zuhalsicimkaradavut.com/tunnel-taught/)** · **[trained model](https://huggingface.co/ZuhalSicim/tunnel-taught-lfm3-designer)** · **[try the designer](https://huggingface.co/spaces/ZuhalSicim/tunnel-taught-designer-demo)**<br>
+  A GPU wind tunnel (lattice Boltzmann on NVIDIA Warp and WebGPU, validated against the Schaefer and Turek benchmark) that grades AI models on a drag design exam. I trained LFM3-1.7B with SFT and GRPO on the simulated drag alone: median drag 1.103 over 10 attempts, the lowest of 25 AI designers on the board (best frontier model 1.105, bare cargo 1.509), for USD 5.82 of paid compute.
 - **[Scientia Finita](https://scientia-finita.github.io)** · **[GitHub org](https://github.com/Scientia-finita)**<br>
   Paired constructive Lean 4 proofs with a bit-parallel Rust engine and WebGPU renderer for a discrete dynamical system.
 - **[mixed-precision-stencils](https://github.com/zuhalsicim/mixed-precision-stencils)** · **[warp-mixed-precision](https://github.com/zuhalsicim/warp-mixed-precision)**<br>
@@ -58,7 +58,7 @@
 
 #### Interactive labs & writing
 
-- [Tunnel-Taught WebGPU](https://zuhalsicimkaradavut.com/tunnel-taught/) · [Scientia Finita WebGPU](https://scientia-finita.github.io) · [Cooling Surrogate](https://huggingface.co/spaces/ZuhalSicim/cooling-surrogate)
+- [Tunnel-Taught WebGPU](https://zuhalsicimkaradavut.com/tunnel-taught/) · [Tunnel-Taught official desk](https://huggingface.co/spaces/ZuhalSicim/tunnel-taught-desk) · [Scientia Finita WebGPU](https://scientia-finita.github.io) · [Cooling Surrogate](https://huggingface.co/spaces/ZuhalSicim/cooling-surrogate)
 - Full write-ups and provenance links at [zuhalsicimkaradavut.com](https://zuhalsicimkaradavut.com)
 - [GPU Inference Lab](https://huggingface.co/spaces/ZuhalSicim/gpu-inference-lab) · [Release Gate App](https://huggingface.co/spaces/ZuhalSicim/release-gate) · [1,034 Spider Answers](https://huggingface.co/spaces/ZuhalSicim/sql-under-compression-explorer)
 - [Speculative Decoding on A100 & Blackwell CUDA](https://huggingface.co/blog/ZuhalSicim/speculative-decoding-under-load-a100) · [The 4-Bit Loss 200 Questions Could Not See](https://huggingface.co/blog/ZuhalSicim/4-bit-loss-200-questions-could-not-see)
