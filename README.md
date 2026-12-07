@@ -69,7 +69,7 @@
 </table>
 
 <details>
-<summary><b>Open upstream PRs in review (23) &amp; full project index</b></summary>
+<summary><b>Open upstream PRs in review (25) &amp; full project index</b></summary>
 
 #### Open upstream PRs
 - [NVIDIA/warp#2485](https://github.com/NVIDIA/warp/pull/2485), [#2504](https://github.com/NVIDIA/warp/pull/2504) & [#2527](https://github.com/NVIDIA/warp/pull/2527): CUDA graph-capturable fixed-step iterative refinement in `KrylovSolve`, direct `u`-suffixed `wp::uint32` literal codegen, and CUDA APIC capture recording for `Mesh.refit()` / `Mesh.points` / `Mesh.velocities`
@@ -78,6 +78,8 @@
 - [tum-pbs/AeroTransformer#1](https://github.com/tum-pbs/AeroTransformer/pull/1): fix ADflow `min_totalRes` column index, `cal_loss` channel-axis slicing, and missing `folder` prefix in `surface_output=False` paths
 - [proximafusion/raytrax#110](https://github.com/proximafusion/raytrax/pull/110): avoid power-series cancellation blowup in `jv_jax` and `jv_series_q` at large arguments
 - [instadeepai/winnow#318](https://github.com/instadeepai/winnow/pull/318): verify precursor m/z agreement after joining mzTab PSMs to spectra so regenerated or reordered MGF files cannot silently corrupt scores
+- [mistralai/mistral-common#529](https://github.com/mistralai/mistral-common/pull/529): preserve source soundfile encoding subtype on `Audio` and OpenAI audio converters so `PCM_24` WAVs are not silently truncated to `PCM_16`
+- [tutao/oxmsg#11](https://github.com/tutao/oxmsg/pull/11): add `.createdOn()` and `.modifiedOn()` setters on `Email` and omit `PR_CLIENT_SUBMIT_TIME` on `MSGFLAG_UNSENT` drafts
 - [SonarSource/sonar-scanner-cargo#83](https://github.com/SonarSource/sonar-scanner-cargo/pull/83): harden archive extraction against leaf-symlink overwrites and entry-order symlink escape chains (approved)
 - [daisytuner/docc#1314](https://github.com/daisytuner/docc/pull/1314): pass DOCC compiler plugin options with `--pass-plugin-arg` on LLVM 24+
 - [ggml-org/llama.cpp#33624](https://github.com/ggml-org/llama.cpp/pull/33624): circular `GGML_OP_PAD` `wrap_around` non-negative modulo index fix across CUDA, CPU, Vulkan, Metal and WebGPU
